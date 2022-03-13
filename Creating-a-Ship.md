@@ -13,4 +13,4 @@ The configuration is a JSON file, consisting of the following attributes:
 - `engine`: A fully qualified (for instance, `core:imperialEngine`) engine name.
 - `particleEmitters`: see [here](https://github.com/MovingBlocks/DestinationSol/wiki/Particle-Emitters)
 - `gunSlots`: Normalised coordinates of the guns. You can get the normalised positions by dividing the x coordinate of the pixel you choose by the width of the texture and the y coordinate by the height. There can be up to two gun slots in a ship.
-- `rigidBody`: The collision hull of the ship. Can be exported via the [Physics Body Editor](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/box2d-editor/physics-body-editor-2.9.2.zip).
+- `rigidBody`: The collision hull of the ship. See [Creating Collision Meshes](Creating-Collision-Meshes) for more information.
