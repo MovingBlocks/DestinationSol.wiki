@@ -11,6 +11,7 @@
 * [Codebase Structure](Codebase-Structure)
 ### Content
 * [Creating a Ship](Creating-a-Ship)
+* [Creating Collision Meshes](Creating-Collision-Meshes)
 * [Projectiles & Clips](Projectiles-&-Clips)
 * [Abilities](Abilities)
 * [Particle Emitters](Particle-Emitters)
