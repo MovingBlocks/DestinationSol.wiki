@@ -19,7 +19,7 @@ The **properties** of projectile must be defined in _/configs/projectilesConfig.
     * Tint for the effect - _tint_
 * The sound for the firing effect - _collisionSound_
 
-For more properties, see [this schema](https://github.com/MovingBlocks/DestinationSol/blob/develop/engine/src/main/resources/assets/schemas/schemaProjectileConfig.json).
+For more properties, see [this schema](https://github.com/MovingBlocks/DestinationSol/blob/develop/engine/src/main/resources/org/destinationsol/assets/schemas/schemaProjectileConfig.json).
 
 An **example** of the config from the caution module:
 
