@@ -10,7 +10,7 @@ An engine consists of a .json file and (optionally) a .png file with it's name e
 - `acceleration`: Determines how fast the ship's forward speed increases.
 - `maxRotationSpeed`: Determines the maximum speed at which a ship can turn.
 
-An example (taken from vanguardelite module in https://github.com/DestinationSol/vanguardelite/blob/main/imperialBigElite/assets/items/engines/imperialEliteEngine/imperialEliteEngine.json) of an engine's config file:
+An example (taken from [vanguardelite module](https://github.com/DestinationSol/vanguardelite/blob/main/imperialBigElite/assets/items/engines/imperialEliteEngine/imperialEliteEngine.json)) of an engine's config file:
 ```json
 {
     "name": "Imperial Elite Engine",
