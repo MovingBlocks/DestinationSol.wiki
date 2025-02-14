@@ -3,7 +3,8 @@ The engine (not to be confused with the game's engine) controls the ship's movem
 
 An engine consists of a .json file and (optionally) a .png file with it's name ending with "Icon". Its folder is stored under `assets/items/engines/<engine name>`.
 
-### Properties of engines include:
+Engine properties include:
+
 - `name`: A string defining the displayed name of an engine.
 - `big`: A boolean value that can be true or false. If true and rotationAcceleration, acceleration, or maxRotationSpeed are not specified, it will default to slower moving/turning compared to false.
 - `rotationAcceleration`: Determines how fast the ship's turning speed increases.
