@@ -57,6 +57,10 @@ items
 
 Configuration files for items vary from item type to item type. We'll go over some of the basic ones here.
 
+#### Engine Configs
+
+Engines are newly added types of items and have their own dedicated page [here](https://github.com/MovingBlocks/DestinationSol/wiki/Engines).
+
 #### Gun Configs
 As configuration files go, gun files are pretty straight forward. The following gun config belongs to the Gryazev Shipunov from the [formic](https://github.com/DestinationSol/formic) faction.
 
