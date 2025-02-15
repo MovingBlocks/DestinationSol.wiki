@@ -9,7 +9,7 @@ Engine properties include:
 - `big`: A boolean value that can be true or false. If true and rotationAcceleration, acceleration, or maxRotationSpeed are not specified, it will default to slower moving/turning compared to false.
 - `rotationAcceleration`: Determines how fast the ship's turning speed increases.
 - `acceleration`: Determines how fast the ship's forward speed increases.
-- `maxRotationSpeed`: Determines the maximum speed at which a ship can turn.
+- `maxRotationSpeed`: Determines the maximum speed at which the ship can turn.
 
 An example (taken from the [vanguardelite](https://github.com/DestinationSol/vanguardelite/blob/main/imperialBigElite/assets/items/engines/imperialEliteEngine/imperialEliteEngine.json) module) of an engine's config file:
 ```json
