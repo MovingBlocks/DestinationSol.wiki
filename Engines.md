@@ -5,7 +5,7 @@ An engine consists of a .json file and (optionally) a .png icon file. Its folder
 
 Engine properties include:
 
-- `name`: A string defining the displayed name of an engine.
+- `name`: A string defining the displayed name of the engine.
 - `big`: A boolean value that can be true or false. If true and rotationAcceleration, acceleration, or maxRotationSpeed are not specified, it will default to slower moving/turning compared to false.
 - `rotationAcceleration`: Determines how fast the ship's turning speed increases.
 - `acceleration`: Determines how fast the ship's forward speed increases.
