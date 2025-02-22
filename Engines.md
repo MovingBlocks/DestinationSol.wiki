@@ -11,7 +11,7 @@ Engine properties include:
 - `acceleration`: Determines how fast the ship's forward speed increases.
 - `maxRotationSpeed`: Determines the maximum speed at which the ship can turn.
 
-An example (taken from the [vanguardelite](https://github.com/DestinationSol/vanguardelite/blob/main/imperialBigElite/assets/items/engines/imperialEliteEngine/imperialEliteEngine.json) module) of an engine's config file:
+An example (taken from the [vanguardelite](https://github.com/DestinationSol/vanguardelite/blob/main/assets/items/engines/imperialEliteEngine/imperialEliteEngine.json) module) of an engine's config file:
 ```json
 {
     "name": "Imperial Elite Engine",
