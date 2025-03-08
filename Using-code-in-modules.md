@@ -52,7 +52,7 @@ public class PlayTimeUpdateSystem implements UpdateAwareSystem {
 ## Console Commands
 See [Creating Commands](Creating-Commands) for more information.
 ## Abilities
-See [Creating Abilities)(Creating-Abilities) for more information.
+See [Creating Abilities](Creating-Abilities) for more information.
 ## NUI
 See [Creating NUI Screens](Creating-NUI-Screens) for more information.
 ## ECS
