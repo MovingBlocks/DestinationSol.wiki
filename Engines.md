@@ -1,7 +1,7 @@
 ## Engines
 The engine (not to be confused with the game's engine) controls the ship's movement characteristics. 
 
-An engine consists of a .json file and (optionally) a .png icon file. Its folder is stored under `assets/items/engines/<engine name>`.
+An engine consists of a .json file and (optionally) a .png icon file. Its folder is stored under `assets/items/engines/<engine name>`. The name of the engine must end with "engine" or "Engine" to be considered an engine.
 
 Engine properties include:
 
